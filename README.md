@@ -1,5 +1,5 @@
 
-# RPG_Warrior
+# RPG-Warrior
 
 A third-person action RPG prototype built with **Unreal Engine 5.6 and C++**, using Unreal's Gameplay Ability System (GAS) to handle combat, abilities, attributes, and gameplay effects.
 
